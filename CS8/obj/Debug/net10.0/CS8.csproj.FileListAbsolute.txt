@@ -1,0 +1,14 @@
+C:\Users\manli\OneDrive\CSharp\CS8\bin\Debug\net10.0\CS8.exe
+C:\Users\manli\OneDrive\CSharp\CS8\bin\Debug\net10.0\CS8.deps.json
+C:\Users\manli\OneDrive\CSharp\CS8\bin\Debug\net10.0\CS8.runtimeconfig.json
+C:\Users\manli\OneDrive\CSharp\CS8\bin\Debug\net10.0\CS8.dll
+C:\Users\manli\OneDrive\CSharp\CS8\bin\Debug\net10.0\CS8.pdb
+C:\Users\manli\OneDrive\CSharp\CS8\obj\Debug\net10.0\CS8.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\manli\OneDrive\CSharp\CS8\obj\Debug\net10.0\CS8.AssemblyInfoInputs.cache
+C:\Users\manli\OneDrive\CSharp\CS8\obj\Debug\net10.0\CS8.AssemblyInfo.cs
+C:\Users\manli\OneDrive\CSharp\CS8\obj\Debug\net10.0\CS8.csproj.CoreCompileInputs.cache
+C:\Users\manli\OneDrive\CSharp\CS8\obj\Debug\net10.0\CS8.dll
+C:\Users\manli\OneDrive\CSharp\CS8\obj\Debug\net10.0\refint\CS8.dll
+C:\Users\manli\OneDrive\CSharp\CS8\obj\Debug\net10.0\CS8.pdb
+C:\Users\manli\OneDrive\CSharp\CS8\obj\Debug\net10.0\CS8.genruntimeconfig.cache
+C:\Users\manli\OneDrive\CSharp\CS8\obj\Debug\net10.0\ref\CS8.dll
